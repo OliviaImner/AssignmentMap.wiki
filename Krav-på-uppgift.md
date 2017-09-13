@@ -32,4 +32,7 @@ Platser:
 * Programmet måste kunna hålla reda på vilka platser som är markerade – operationerna Hide och Remove arbetar på de markerade platserna.
 
 Search
-* 
+* Den börjar med att avmarkera ev. platser som är markerade före sökningen, hämtar den söksträngen från sökfältet, och gör alla platser som har detta namn synliga och markerade.
+* Resultatet av sökningen presenteras alltså genom att platser med detta namn blir markerade (och synliga om de var gömda förut).
+* Search-operationen förutsätter att man snabbt kan få fram alla platser som har angivet namn. Det behövs en lämplig datastruktur som gör det möjligt. Obs att vi låtsas som om antalet platser kan vara mycket stort, sekvensiell genomgång av olämpliga datastrukturer kan därför inte accepteras.
+ 
